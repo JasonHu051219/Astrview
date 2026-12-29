@@ -1,5 +1,7 @@
 # Astrview
 
+> **项目已停止维护。** Astrview 不再发布更新或修复，也不再提供技术支持。现有版本和以下文档保留供参考。
+
 Astrview 是一个用于启动和管理 [AstrBot](https://github.com/AstrBotDevs/AstrBot) 的原生 macOS 应用。它用 Swift 和 AppKit 显示启动日志，使用 WKWebView 打开 AstrBot 自带的控制面板。不依赖 Electron，也不需要安装完整的 Xcode。
 
 ## 快速开始
